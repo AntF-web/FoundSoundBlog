@@ -1,12 +1,21 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>FOUND / SOUND</title>
     <link>https://blog.antzone.be/</link>
     <description>Independent music notes, stories and discoveries.</description>
     <language>en</language>
     <atom:link href="https://blog.antzone.be/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 18 Nov 2026 11:52:36 GMT</lastBuildDate>
+    <item>
+      <title>Reading the Dance Floor</title>
+      <link>https://blog.antzone.be/2026-12-07-reading-the-dance-floor.html</link>
+      <guid isPermaLink="true">https://blog.antzone.be/2026-12-07-reading-the-dance-floor.html</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <description>DJ Culture, Party Lines and Sound System: three perspectives on creativity, partying and power.</description>
+      <category>dj</category>
+      <category>music</category>
+      <category>politics</category>
+    </item>
     <item>
       <title>PLEASE DON’T FEED THE SAMPLER</title>
       <link>https://blog.antzone.be/2026-11-18-please-don-t-feed-the-sampler.html</link>
